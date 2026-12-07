@@ -8,7 +8,7 @@ import static student.server.AdventureServer.createServer;
 
 public class MyAdventureMain {
     // The flag to determine whether run game locally. Set to false will result in run game in server.
-    private static final boolean RUN_LOCALLY = true;
+    private static final boolean RUN_LOCALLY = false;
 
     /**
      * This method launches and starts the game.
